@@ -1,0 +1,2 @@
+C:\MinGW\bin\ar.exe qc libthermostat_lib.a CMakeFiles/thermostat_lib.dir/heater.cpp.obj CMakeFiles/thermostat_lib.dir/main_loop.cpp.obj CMakeFiles/thermostat_lib.dir/pid.cpp.obj CMakeFiles/thermostat_lib.dir/sensor.cpp.obj
+C:\MinGW\bin\ranlib.exe libthermostat_lib.a

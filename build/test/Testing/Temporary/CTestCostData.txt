@@ -1,0 +1,17 @@
+Sensor.ConvertsMidpoint 32 0.0002564
+Sensor.ClampsBelowZero 32 0.000228925
+Sensor.ClampsAboveMax 32 0.000247678
+Pid.ZeroErrorProducesZeroOutput 23 0.000323083
+Pid.ProportionalTermScalesWithError 21 0.000429019
+Pid.OutputMaxLimit 18 0.00038345
+Pid.OutputMinLimit 15 0.00053632
+Pid.IntegratorIsGrowing 12 0.000581608
+Pid.IntegratorIsDecreasing 10 0.00080995
+Heater.IsNotOn 9 0.000763144
+Heater.IsOn 8 0.000965412
+FakeUart.Send 7 0.0010131
+FakeUart.Receive 6 0.00128395
+Eeprom.StoreSetpoint 4 0.00171525
+Eeprom.LoadSetpoint 3 0.0026679
+MainLoop.TurnsHeaterOnBellowsSetpoint 1 0.0072141
+---
