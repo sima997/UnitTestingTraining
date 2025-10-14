@@ -1,0 +1,9 @@
+# Ignore CMake build directory
+build/
+
+# Optional: ignore other common CMake-generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+install_manifest.txt
