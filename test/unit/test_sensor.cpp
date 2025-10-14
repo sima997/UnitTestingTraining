@@ -1,6 +1,6 @@
 #include "gtest/gtest.h"
 #include "fakes.hpp"
-#include "Sensor.hpp"
+#include "sensor.hpp"
 
 TEST(Sensor, ConvertsMidpoint) {
     FakeAdc adc;
